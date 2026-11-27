@@ -1,14 +1,11 @@
 ---
+import Paper from '../layouts/Paper.astro';
 import MainBarTinyLite from '../components/MainBarTinyLite.astro';
+import Footer from '../components/Footer.astro';
 import '../styles/global.css';
 ---
 
-<html>
-	<head>
-		<title>About Blob</title>
-	</head>
-	<body>
-		<MainBarTinyLite />
-
-	</body>
-</html>
+<Paper ptitle="About Blob" widthValue="55%">
+  <MainBarTinyLite />
+  <Footer />
+</Paper>

@@ -1,8 +1,9 @@
 .page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   width: var(--page-width);
   max-width: 100%;
-  height: auto;
   box-sizing: border-box;
   margin: 0 auto;
-  border: 1px solid red;
 }

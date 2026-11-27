@@ -1,0 +1,23 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import '../../styles/blog/writeEntry.css'
+
+interface Props {
+	ptitle: string;
+	path: string;
+	tags: string;
+	ptype: number;
+
+}
+
+const { ptitle, path, tags} = Astro.props;
+---
+
+
+<a href=`${path}` class="card">
+	<div class="content">
+		  <h1>{ptitle}</h1>
+		  <p class="tags"><strong>{tags}</strong></p>
+	</div>
+</a>

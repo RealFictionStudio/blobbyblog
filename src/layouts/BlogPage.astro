@@ -27,28 +27,21 @@ const posts = Object.entries(allPosts)
   );
 ---
 
-<html>
-	<head>
-		<title>Blobby Posts</title>
-	</head>
-	<body>
-		<Paper ptitle="Blobby Blog" widthValue="50%">
-			<MainBarTiny />
-			
+<Paper ptitle="Blobby Posts" widthValue="50%">
+	<MainBarTiny />
+	
 
-				<div class="posts">
-					{posts.map((post) => (
-					<BlogEntry 
-					ptitle={`${post.frontmatter.title}`}
-					desc={`${post.frontmatter.description}`}
-					path={`/${postType}/${post.slug}/`}
-					imagePath={`/src/assets/${post.frontmatter.thumb}`}
-					tags={`${post.frontmatter.tags}`}
-					ptype=1 />
-					))}
-				</div>
+		<div class="posts">
+			{posts.map((post) => (
+			<BlogEntry 
+			ptitle={`${post.frontmatter.title}`}
+			desc={`${post.frontmatter.description}`}
+			path={`/${postType}/${post.slug}/`}
+			imagePath={`/src/assets/${post.frontmatter.thumb}`}
+			tags={`${post.frontmatter.tags}`}
+			ptype=1 />
+			))}
+		</div>
 
-				<Footer/>
-		</Paper>
-	</body>
-</html>
+		<Footer/>
+</Paper>
